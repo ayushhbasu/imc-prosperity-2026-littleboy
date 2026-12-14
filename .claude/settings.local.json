@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python backtest.py)",
+      "Bash(python3 backtest.py)",
+      "Bash(python3 backtest.py --trader trader.py)",
+      "Bash(python3 backtest.py --trader trader_optimized.py)",
+      "Bash(python3 sweep.py)"
+    ]
+  }
+}
